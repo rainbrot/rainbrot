@@ -1,6 +1,6 @@
 # Ishaan Sethi
 
-I’m a computer science and math student working on web application security and atmospheric data analysis. I’m open to software and security internships and research collaborations.
+I’m a high school student interested in computer science and math student working on web application security and atmospheric data analysis. I’m open to software and security internships and research collaborations.
 
 [Portfolio](https://ishaan.tech) · [CV](https://ishaan.tech/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rainbrot/)
 
